@@ -37,9 +37,9 @@ The paid **[Windows Endpoint Security Audit](https://toddler644.gumroad.com/l/eb
 *Disclosure: I'm the author and I sell that full version. This quick check is free under the MIT license with no strings attached.*
 
 ## More free resources
-- [Free 5-minute small business security self-assessment](https://jakeddot.github.io/small-business-security-templates/security-self-assessment.html)
-- [Windows security audit with PowerShell: what to check](https://jakeddot.github.io/small-business-security-templates/windows-security-audit-powershell.html)
-- [Small business cybersecurity checklist](https://jakeddot.github.io/small-business-security-templates/small-business-cybersecurity-checklist.html)
+- [Free 5-minute small business security self-assessment](https://cyberchecklists.com/security-self-assessment.html)
+- [Windows security audit with PowerShell: what to check](https://cyberchecklists.com/windows-security-audit-powershell.html)
+- [Small business cybersecurity checklist](https://cyberchecklists.com/small-business-cybersecurity-checklist.html)
 
 ## License
 MIT. See [LICENSE](LICENSE). Provided as-is, without warranty. Test before using in production.
