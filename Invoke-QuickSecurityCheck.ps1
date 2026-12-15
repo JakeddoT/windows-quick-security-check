@@ -1,3 +1,37 @@
+<#PSScriptInfo
+
+.VERSION 1.1.0
+
+.GUID b7a0ae68-f3dd-4bca-9a58-60c711832a07
+
+.AUTHOR William Todd
+
+.COMPANYNAME CyberChecklists.com
+
+.COPYRIGHT (c) 2026 William Todd. MIT License.
+
+.TAGS Security Audit Windows Defender Firewall BitLocker RDP SMBv1 SmallBusiness MSP Compliance
+
+.LICENSEURI https://github.com/JakeddoT/windows-quick-security-check/blob/main/LICENSE
+
+.PROJECTURI https://cyberchecklists.com/windows-security-audit-powershell.html
+
+.ICONURI
+
+.EXTERNALMODULEDEPENDENCIES
+
+.REQUIREDSCRIPTS
+
+.EXTERNALSCRIPTDEPENDENCIES
+
+.RELEASENOTES
+1.1.0 Adds PowerShell Gallery metadata and a link to the free guide.
+1.0.0 Initial release: 6 read-only checks with PASS/WARN/FAIL and an optional HTML report.
+
+.PRIVATEDATA
+
+#>
+
 <#
 .SYNOPSIS
     Free, read-only quick security check for a Windows PC (6 checks).
@@ -14,6 +48,9 @@
     The script makes NO changes. It only reads settings and prints PASS / WARN / FAIL.
     Run it in an elevated (Run as administrator) PowerShell window for complete results.
     Use -Html to also save a simple HTML report next to the script.
+
+    Free guide to what each check means and how to fix it:
+    https://cyberchecklists.com/windows-security-audit-powershell.html
 
     Full version (15 checks, color-coded HTML report, local admins, ports, UAC,
     screen lock, PowerShell v2, plus 4 bonus scripts):
@@ -114,6 +151,7 @@ $fails = @($results | Where-Object Status -eq 'FAIL').Count
 $warns = @($results | Where-Object Status -eq 'WARN').Count
 Write-Host ""
 Write-Host ("Summary: {0} pass, {1} warn, {2} fail" -f ($results.Count - $fails - $warns), $warns, $fails) -ForegroundColor Cyan
+Write-Host "What each result means and how to fix it: https://cyberchecklists.com/windows-security-audit-powershell.html" -ForegroundColor DarkGray
 Write-Host "Full 15-check audit with HTML report: https://toddler644.gumroad.com/l/ebylvl" -ForegroundColor DarkGray
 
 if ($Html) {
@@ -128,7 +166,7 @@ if ($Html) {
 <h1>Quick Security Check</h1><p>$env:COMPUTERNAME &middot; $(Get-Date -Format 'yyyy-MM-dd HH:mm') &middot; $($results.Count - $fails - $warns) pass, $warns warn, $fails fail</p>
 <table><tr><th>Status</th><th>Check</th><th>Detail</th><th>Fix</th></tr>
 $rows
-</table><p style="color:#64748b">Free quick check (6 items). Full audit with 15 checks: <a href="https://toddler644.gumroad.com/l/ebylvl">Windows Endpoint Security Audit</a></p></body></html>
+</table><p style="color:#64748b">Free quick check (6 items). Full audit with 15 checks: <a href="https://toddler644.gumroad.com/l/ebylvl">Windows Endpoint Security Audit</a>. What each result means and how to fix it: <a href="https://cyberchecklists.com/windows-security-audit-powershell.html">free guide at CyberChecklists.com</a></p></body></html>
 "@ | Set-Content -Path $path -Encoding UTF8
     Write-Host "HTML report saved: $path" -ForegroundColor Cyan
 }
