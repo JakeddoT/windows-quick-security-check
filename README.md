@@ -19,6 +19,14 @@ A free, **read-only** PowerShell script that checks the six Windows security bas
 
 It makes **no changes** to the computer. Read the script before running it. It's short and commented.
 
+## Install from the PowerShell Gallery
+
+```powershell
+Install-Script -Name Invoke-QuickSecurityCheck -Scope CurrentUser
+```
+
+Listing: https://www.powershellgallery.com/packages/Invoke-QuickSecurityCheck
+
 ## Run it
 
 ```powershell
