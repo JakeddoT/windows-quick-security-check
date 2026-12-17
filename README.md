@@ -40,7 +40,7 @@ Works with Windows PowerShell 5.1 on Windows 10 and 11. Without admin rights, a 
 
 ## Want the full audit?
 
-The paid **[Windows Endpoint Security Audit](https://toddler644.gumroad.com/l/ebylvl)** ($24) runs 15 checks with a color-coded HTML report. It adds local administrators and the Guest account, pending reboot, UAC, screen lock policy, PowerShell v2, and listening ports, plus 4 bonus read-only scripts (software inventory, startup items and scheduled tasks, failed logons, share permissions). It's useful for onboarding a new client or after an incident.
+The paid **[Windows Endpoint Security Audit](https://williamddot.gumroad.com/l/ebylvl)** ($24) runs 15 checks with a color-coded HTML report. It adds local administrators and the Guest account, pending reboot, UAC, screen lock policy, PowerShell v2, and listening ports, plus 4 bonus read-only scripts (software inventory, startup items and scheduled tasks, failed logons, share permissions). It's useful for onboarding a new client or after an incident.
 
 *Disclosure: I'm the author and I sell that full version. This quick check is free under the MIT license with no strings attached.*
 

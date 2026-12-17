@@ -54,7 +54,7 @@
 
     Full version (15 checks, color-coded HTML report, local admins, ports, UAC,
     screen lock, PowerShell v2, plus 4 bonus scripts):
-    https://toddler644.gumroad.com/l/ebylvl
+    https://williamddot.gumroad.com/l/ebylvl
 
 .EXAMPLE
     .\Invoke-QuickSecurityCheck.ps1
@@ -152,7 +152,7 @@ $warns = @($results | Where-Object Status -eq 'WARN').Count
 Write-Host ""
 Write-Host ("Summary: {0} pass, {1} warn, {2} fail" -f ($results.Count - $fails - $warns), $warns, $fails) -ForegroundColor Cyan
 Write-Host "What each result means and how to fix it: https://cyberchecklists.com/windows-security-audit-powershell.html" -ForegroundColor DarkGray
-Write-Host "Full 15-check audit with HTML report: https://toddler644.gumroad.com/l/ebylvl" -ForegroundColor DarkGray
+Write-Host "Full 15-check audit with HTML report: https://williamddot.gumroad.com/l/ebylvl" -ForegroundColor DarkGray
 
 if ($Html) {
     $rows = ($results | ForEach-Object {
@@ -166,7 +166,7 @@ if ($Html) {
 <h1>Quick Security Check</h1><p>$env:COMPUTERNAME &middot; $(Get-Date -Format 'yyyy-MM-dd HH:mm') &middot; $($results.Count - $fails - $warns) pass, $warns warn, $fails fail</p>
 <table><tr><th>Status</th><th>Check</th><th>Detail</th><th>Fix</th></tr>
 $rows
-</table><p style="color:#64748b">Free quick check (6 items). Full audit with 15 checks: <a href="https://toddler644.gumroad.com/l/ebylvl">Windows Endpoint Security Audit</a>. What each result means and how to fix it: <a href="https://cyberchecklists.com/windows-security-audit-powershell.html">free guide at CyberChecklists.com</a></p></body></html>
+</table><p style="color:#64748b">Free quick check (6 items). Full audit with 15 checks: <a href="https://williamddot.gumroad.com/l/ebylvl">Windows Endpoint Security Audit</a>. What each result means and how to fix it: <a href="https://cyberchecklists.com/windows-security-audit-powershell.html">free guide at CyberChecklists.com</a></p></body></html>
 "@ | Set-Content -Path $path -Encoding UTF8
     Write-Host "HTML report saved: $path" -ForegroundColor Cyan
 }
